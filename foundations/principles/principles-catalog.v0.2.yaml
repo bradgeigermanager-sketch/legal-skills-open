@@ -1,0 +1,155 @@
+schema_version: "0.2"
+catalog_id: "FOUNDATIONAL-LEGAL-PRINCIPLES"
+status: "development_proposal"
+scope: "general_educational_concepts"
+notice: >
+  These are broad jurisprudential concepts, not claims that every jurisdiction
+  recognizes identical doctrines or legal tests. Positive-law implementations
+  require jurisdiction-specific authority, temporal validation, and review.
+principles:
+  - id: "LEGAL-PRINCIPLE-0001"
+    name: "Legality"
+    why: "Constrain arbitrary action by requiring authority to be grounded in valid, knowable, applicable law."
+    problem: ["arbitrary_power", "unpredictable_rules", "unauthorized_action"]
+    protects: ["liberty", "predictability", "legitimacy"]
+    failure_modes: ["ultra_vires_action", "secret_rules", "selective_enforcement"]
+    tensions: ["emergency_response", "discretion", "legal_change"]
+  - id: "LEGAL-PRINCIPLE-0002"
+    name: "Equality Before the Law"
+    why: "Prevent irrelevant status, wealth, influence, or identity from controlling legal treatment."
+    problem: ["favoritism", "arbitrary_differentiation", "discrimination"]
+    protects: ["equal_status", "fairness", "participation"]
+    failure_modes: ["selective_enforcement", "unjustified_classification", "formal_equality_masking_barriers"]
+    tensions: ["individualized_treatment", "remedial_measures", "relevant_differences"]
+  - id: "LEGAL-PRINCIPLE-0003"
+    name: "Human Dignity"
+    why: "Recognize people as persons with inherent worth, agency, and interests, not merely instruments."
+    problem: ["dehumanization", "coercion", "degrading_treatment"]
+    protects: ["personhood", "autonomy", "bodily_integrity"]
+    failure_modes: ["instrumentalization", "degrading_treatment", "denial_of_agency"]
+    tensions: ["public_safety", "competing_rights", "collective_interests"]
+  - id: "LEGAL-PRINCIPLE-0004"
+    name: "Accountability"
+    why: "Create mechanisms to explain, review, and remedy the exercise and misuse of authority."
+    problem: ["impunity", "institutional_self_protection", "unremedied_harm"]
+    protects: ["trust", "responsibility", "redress"]
+    failure_modes: ["unreviewable_power", "retaliation", "nontransparent_investigation"]
+    tensions: ["fair_process", "confidentiality", "independence"]
+  - id: "LEGAL-PRINCIPLE-0005"
+    name: "Due Process"
+    why: "Reduce arbitrary, biased, uninformed, and erroneous decisions through legally required safeguards."
+    problem: ["arbitrary_decisions", "factual_error", "bias", "abuse_of_authority"]
+    protects: ["fair_participation", "liberty", "property", "reliable_decisions"]
+    mechanisms: ["notice", "opportunity_to_respond", "impartial_decision_maker", "review_when_required"]
+    tensions: ["efficiency", "urgency", "finality"]
+  - id: "LEGAL-PRINCIPLE-0006"
+    name: "Presumption of Innocence"
+    why: "Prevent accusation from being treated as proof and allocate criminal adjudicative error risk consistently with liberty protections."
+    scope_note: "Criminal adjudication; do not automatically extend the doctrine to every noncriminal proceeding."
+    protects: ["liberty", "fair_trial", "adjudicative_integrity"]
+    mechanisms: ["burden_of_proof", "standard_of_proof", "impartial_trial", "evidence_rules"]
+    failure_modes: ["unsupported_conviction", "prejudgment", "unauthorized_burden_shifting"]
+  - id: "LEGAL-PRINCIPLE-0007"
+    name: "Impartiality"
+    why: "Ensure decisions turn on relevant facts and law rather than improper interests, bias, or prejudgment."
+    problem: ["actual_bias", "conflict_of_interest", "prejudgment"]
+    protects: ["fairness", "confidence", "neutrality"]
+    mechanisms: ["disclosure", "recusal_rules", "independent_review"]
+    tensions: ["decision_maker_availability", "expertise", "recusal_abuse"]
+  - id: "LEGAL-PRINCIPLE-0008"
+    name: "Independent Adjudication"
+    why: "Prevent interested parties or external actors from controlling the resolution of disputes about their own conduct or authority."
+    problem: ["political_interference", "party_control", "retaliatory_decisions"]
+    protects: ["neutral_dispute_resolution", "rights", "legitimacy"]
+    mechanisms: ["structural_safeguards", "separation_of_functions", "review"]
+    tensions: ["democratic_accountability", "ethical_oversight"]
+  - id: "LEGAL-PRINCIPLE-0009"
+    name: "Transparency"
+    why: "Enable affected people and the public to understand decisions, detect error, and scrutinize power."
+    problem: ["secret_rules", "concealed_error", "unreviewable_discretion"]
+    protects: ["oversight", "participation", "trust"]
+    mechanisms: ["publication", "reasoned_decisions", "records_access"]
+    tensions: ["privacy", "security", "confidentiality"]
+  - id: "LEGAL-PRINCIPLE-0010"
+    name: "Legal Certainty"
+    why: "Allow people to understand legal obligations and plan conduct with reasonable predictability."
+    problem: ["vague_obligations", "inconsistent_interpretation", "unpredictable_change"]
+    protects: ["planning", "reliance", "fair_warning", "stability"]
+    mechanisms: ["publication", "clear_drafting", "consistent_interpretation"]
+    tensions: ["flexibility", "equity", "rapid_change"]
+  - id: "LEGAL-PRINCIPLE-0011"
+    name: "Proportionality"
+    why: "Prevent legitimate objectives from becoming a license for excessive or unnecessary interference."
+    scope_note: "Specific tests and availability differ by jurisdiction and legal context."
+    protects: ["rights", "liberty", "reasoned_governance"]
+    mechanisms: ["legitimate_aim", "suitability", "necessity_where_applicable", "balancing_where_applicable"]
+    tensions: ["public_safety", "administrability", "jurisdiction_specific_tests"]
+  - id: "LEGAL-PRINCIPLE-0012"
+    name: "Fair Notice"
+    why: "Prevent consequences being imposed through procedures that deny legally meaningful knowledge and opportunity to respond."
+    problem: ["surprise", "missed_response_opportunity", "unpublished_obligations"]
+    protects: ["participation", "fair_warning", "procedural_fairness"]
+    mechanisms: ["service", "publication", "clear_notice", "response_periods"]
+    tensions: ["urgency", "constructive_notice", "procedural_rules"]
+  - id: "LEGAL-PRINCIPLE-0013"
+    name: "Access to Justice"
+    why: "Make rights and remedies practically usable rather than merely formal."
+    problem: ["prohibitive_cost", "procedural_complexity", "language_or_access_barriers"]
+    protects: ["effective_remedy", "participation", "equality"]
+    mechanisms: ["accessible_procedures", "legal_aid_where_available", "language_access", "accommodations"]
+    tensions: ["limited_resources", "merit_screening", "finality"]
+  - id: "LEGAL-PRINCIPLE-0014"
+    name: "Evidence-Based Decisions"
+    why: "Reduce errors arising from unreliable memory, perception, testimony, methods, and unsupported assumptions."
+    problem: ["false_inference", "unreliable_testimony", "fabricated_or_misread_evidence"]
+    protects: ["accuracy", "fairness", "reliable_adjudication"]
+    mechanisms: ["authentication", "testing_and_challenge", "expert_scrutiny", "burdens_and_standards"]
+    tensions: ["privacy", "confidential_sources", "cost", "admissibility_vs_weight"]
+  - id: "LEGAL-PRINCIPLE-0015"
+    name: "Good-Faith Participation"
+    why: "Protect the integrity of legal processes against knowing deception, obstruction, and manipulation."
+    problem: ["fraud", "abuse_of_process", "deliberate_obstruction"]
+    protects: ["integrity", "fairness", "efficient_resolution"]
+    mechanisms: ["candor_duties", "disclosure_rules", "sanctions_where_authorized"]
+    tensions: ["privilege", "adversarial_advocacy", "access_to_courts"]
+  - id: "LEGAL-PRINCIPLE-0016"
+    name: "Protection of Rights"
+    why: "Protect important individual and collective interests against unjustified interference and exploitation."
+    problem: ["coercion", "arbitrary_interference", "exploitation"]
+    protects: ["liberty", "autonomy", "security", "equality"]
+    mechanisms: ["constitutional_and_statutory_guarantees", "enforcement", "remedies", "review"]
+    tensions: ["conflicting_rights", "public_interests", "scope_and_limits"]
+  - id: "LEGAL-PRINCIPLE-0017"
+    name: "Limits on Authority"
+    why: "Prevent powers from expanding beyond their lawful source, purpose, scope, and review."
+    problem: ["ultra_vires_action", "concentration_of_power", "unbounded_discretion"]
+    protects: ["liberty", "constitutional_order", "accountability"]
+    mechanisms: ["delegated_power_limits", "separation_of_powers", "judicial_review", "oversight"]
+    tensions: ["emergency_powers", "delegation", "institutional_competence"]
+  - id: "LEGAL-PRINCIPLE-0018"
+    name: "Consistency and Precedent"
+    why: "Reduce arbitrary variation and make legal application more predictable while allowing lawful distinctions and development."
+    problem: ["inconsistent_outcomes", "unexplained_departures", "uncertain_expectations"]
+    protects: ["predictability", "equal_treatment", "coherence"]
+    mechanisms: ["precedent_where_applicable", "reasoned_distinctions", "publication", "review"]
+    tensions: ["correction", "legal_evolution", "materially_different_facts"]
+  - id: "LEGAL-PRINCIPLE-0019"
+    name: "Remedies and Redress"
+    why: "Prevent legal rights and prohibitions from becoming practically hollow when violations cannot be addressed."
+    problem: ["unremedied_harm", "continuing_violation", "ineffective_rights"]
+    protects: ["restoration", "compensation", "enforcement"]
+    mechanisms: ["damages", "injunctions", "declaratory_relief", "authorized_administrative_or_criminal_remedies"]
+    tensions: ["causation", "immunities", "finality", "remedial_limits"]
+  - id: "LEGAL-PRINCIPLE-0020"
+    name: "Continuous Correction"
+    why: "Recognize that people, evidence, institutions, and legal rules are fallible and require lawful mechanisms for review and improvement."
+    problem: ["uncorrected_error", "institutional_drift", "outdated_rules"]
+    protects: ["accuracy", "legitimacy", "adaptability", "justice"]
+    mechanisms: ["appeals", "reconsideration", "legislative_revision", "audits", "independent_review"]
+    tensions: ["finality", "reliance", "resource_limits", "stability"]
+cross_cutting_requirements:
+  - "Explain both why and why-not for each principle."
+  - "Distinguish normative justification from positive law and empirical evaluation."
+  - "Identify competing principles without assuming a universal hierarchy."
+  - "Record jurisdiction, source, authority status, effective date, and review date for every legal implementation."
+  - "Do not infer identical legal force across jurisdictions."
